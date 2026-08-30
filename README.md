@@ -14,7 +14,7 @@ Concluí meu Ensino Fundamental no **Centro de Educação Municipal Deputado Man
 
 Atualmente estou construindo minha base em programação e tecnologia através dos estudos, projetos acadêmicos e projetos pessoais.
 
-Ainda estou no começo da minha jornada na área de **TI**. Neste momento, meu objetivo é conhecer diferentes áreas da tecnologia, aprender coisas novas e descobrir com qual área mais me identifico.
+Ainda estou no começo da minha jornada na área de **TI**. Neste momento, quero conhecer diferentes áreas da tecnologia, aprender coisas novas e descobrir com qual área mais me identifico.
 
 No futuro, pretendo escolher uma área para me especializar e desenvolver conhecimentos cada vez mais avançados.
 
@@ -38,7 +38,7 @@ Atualmente tenho **conhecimentos básicos** em algumas linguagens, tecnologias e
 
 > ⚠️ **Meu nível atual:** não domino todas essas tecnologias. Tenho conhecimentos principalmente básicos e continuo estudando para melhorar minhas habilidades.
 
-Meu objetivo é aprofundar meus conhecimentos nas tecnologias que forem mais importantes para a área de TI que eu escolher seguir.
+Pretendo aprofundar meus conhecimentos nas tecnologias que forem mais importantes para a área de TI que eu escolher seguir.
 
 ---
 
@@ -55,31 +55,29 @@ Atualmente estou focado em construir uma boa base em:
 * 🏗️ Conceitos de Engenharia de Software
 * 🤖 Introdução à Inteligência Artificial
 
+---
+
 ## 🚀 Projetos
 
 <!--
-Aqui você vai colocar seus principais projetos conforme for criando.
+Adicione seus principais projetos aqui conforme for criando.
 
-Quando tiver um projeto, use este modelo:
+Modelo:
 
 ### 🎯 Nome do projeto
 
 Breve descrição explicando o que o projeto faz,
-qual problema ele resolve e o que você aprendeu com ele.
+qual problema ele resolve e o que você aprendeu.
 
 **Tecnologias:** `Python` `HTML` `CSS`
 
 🔗 [Ver projeto](LINK_DO_REPOSITORIO)
-
 -->
 
 🚧 **Projetos em desenvolvimento...**
 
 🌐 **Portfólio:** em breve
 
-🚧 **Projetos em desenvolvimento...**
-
-🌐 **Portfólio:** em breve
 ---
 
 ## 🌱 Minha jornada
@@ -96,22 +94,6 @@ Cada projeto, erro e novo conhecimento faz parte do meu aprendizado.
 
 ## 📈 Evolução
 
-<!--
-ESTA PARTE PODE SER ATUALIZADA CONFORME VOCÊ EVOLUIR.
-
-Exemplo:
-
-### 2026
-- Aprendendo lógica de programação
-- Primeiros projetos em Python
-- Aprendendo Git e GitHub
-- Primeiros projetos Web
-- Primeiros projetos com Arduino
-
-### 2027
-- ...
--->
-
 ### 📅 2026
 
 * 📚 Construindo minha base em programação
@@ -120,6 +102,16 @@ Exemplo:
 * 🔀 Aprendendo Git e GitHub
 * ⚙️ Trabalhando com projetos de Arduino
 * 🚀 Começando a construir meu portfólio
+
+<!--
+Nos próximos anos, adicione novas conquistas aqui.
+
+Exemplo:
+
+### 📅 2027
+
+- ...
+-->
 
 ---
 
@@ -140,22 +132,8 @@ Algumas áreas que tenho interesse em conhecer melhor:
 
 <!--
 Quando descobrir qual área você mais gosta,
-pode remover esta seção ou transformá-la em:
-
-"## 🎯 Minha área de foco"
-
-e colocar a área escolhida.
+transforme esta seção em "🎯 Minha área de foco".
 -->
-
----
-
-## 🛠️ Ferramentas que utilizo
-
-💻 **Editor:** VS Code
-🔀 **Controle de versão:** Git / GitHub
-⚙️ **Eletrônica:** Arduino
-🐍 **Programação:** Python
-🌐 **Web:** HTML / CSS / JavaScript
 
 ---
 
@@ -164,7 +142,7 @@ e colocar a área escolhida.
 📷 Instagram: [@felipechenfan](https://www.instagram.com/felipechenfan/)
 
 <!--
-ADICIONE OUTRAS REDES QUANDO QUISER:
+Quando quiser, adicione:
 
 📧 Email: seuemail@email.com
 💼 LinkedIn: SEU_LINK
@@ -178,4 +156,3 @@ ADICIONE OUTRAS REDES QUANDO QUISER:
 Se você chegou até aqui, obrigado por conhecer um pouco da minha jornada.
 
 **Este perfil vai evoluir junto comigo. 🚀**
-
