@@ -55,42 +55,6 @@ Atualmente estou focado em construir uma boa base em:
 * 🏗️ Conceitos de Engenharia de Software
 * 🤖 Introdução à Inteligência Artificial
 
----
-
-## 🚀 Projetos
-
-<!--
-ADICIONE SEUS PROJETOS AQUI.
-
-Quando tiver um projeto interessante, use este modelo:
-
-### 🔹 Nome do projeto
-
-Descrição curta explicando o que o projeto faz,
-qual problema ele resolve e o que você aprendeu desenvolvendo ele.
-
-**Tecnologias:** `Python` `HTML` `CSS`
-
-🔗 [Ver projeto](LINK_DO_REPOSITORIO)
-
-Você também pode colocar uma imagem ou GIF do projeto.
-
-Exemplo:
-
-### 🎯 Focus3
-
-Aplicação criada para ajudar na organização de tarefas
-diárias através de uma abordagem simples e objetiva.
-
-**Tecnologias:** `Python` `JavaScript`
-
-🔗 [Ver projeto](LINK_DO_REPOSITORIO)
--->
-
-🚧 **Projetos em desenvolvimento...**
-
----
-
 ## 🚀 Projetos
 
 <!--
@@ -108,6 +72,10 @@ qual problema ele resolve e o que você aprendeu com ele.
 🔗 [Ver projeto](LINK_DO_REPOSITORIO)
 
 -->
+
+🚧 **Projetos em desenvolvimento...**
+
+🌐 **Portfólio:** em breve
 
 🚧 **Projetos em desenvolvimento...**
 
